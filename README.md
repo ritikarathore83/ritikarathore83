@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Ritika Rathore
 
-<!--
-**ritikarathore83/ritikarathore83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering Student  
+Focused on Java, DSA & Backend Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Strengthening Core Java & OOPS
+- Practicing Data Structures & Algorithms
+- Building Backend Projects
+
+---
+
+## Certifications
+- Oracle Cloud Infrastructure AI Foundations Associate (2025)
+- Deloitte Australia – Technology & Data Analytics Job Simulations
+
+---
+
+## Tech Stack
+- Java
+- DSA
+- OOPS
+- Git & GitHub
+- Basic SQL
+
+---
+
+## Goal
+To build strong software fundamentals and become industry-ready as a Software Developer.

@@ -1,12 +1,12 @@
 # Hi, I'm Ritika Rathore
 
 Computer Science Engineering Student  
-Focused on Python,SQL,GENERATIVE AI, AI/Ml, DSA & Backend Development  
+Focused on Python, SQL, GENERATIVE AI, AI/Ml, DSA  
 
 ---
 
 ## Current Focus
-- Strengthening Core Java & OOPS
+- Strengthening Core Python, Java & OOPS
 - Practicing Data Structures & Algorithms
 - Building Backend Projects
 
@@ -19,6 +19,7 @@ Focused on Python,SQL,GENERATIVE AI, AI/Ml, DSA & Backend Development
 ---
 
 ## Tech Stack
+- Python 
 - Java
 - DSA
 - OOPS

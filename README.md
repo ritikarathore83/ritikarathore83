@@ -1,7 +1,7 @@
 # Hi, I'm Ritika Rathore
 
 Computer Science Engineering Student  
-Focused on Java, DSA & Backend Development  
+Focused on Python,SQL,GENERATIVE AI, AI/Ml, DSA & Backend Development  
 
 ---
 
